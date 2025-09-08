@@ -82,4 +82,3 @@ This portfolio is deployed using **GitHub Pages**:
 📧 Contact
 Trisha Sagar - trishasag7604@gmail.com
 
-Project Link: https://github.com/trisha-sagar764/trisha-sagar-portfolio
